@@ -63,7 +63,7 @@ class MainActivity : AppCompatActivity() {
         val title = TextView(this).apply {
             text = "Soccer Pro Aim"
             textSize = 28f
-            isFakeBoldText = true
+            paint.isFakeBoldText = true
             setTextColor(Color.WHITE)
         }
         val subtitle = TextView(this).apply {

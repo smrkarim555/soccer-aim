@@ -278,7 +278,7 @@ class OverlayService : Service() {
         lblTitle = TextView(this).apply {
             text = "Pro Aim"
             textSize = 12.5f
-            isFakeBoldText = true
+            paint.isFakeBoldText = true
             setTextColor(Color.rgb(56, 189, 248))
             setPadding(4, 0, 12, 0)
         }
